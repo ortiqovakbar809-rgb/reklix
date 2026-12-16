@@ -1,2 +1,5 @@
-// Vercel catch-all Node Function for every /api/* request.
-module.exports = require('../server');
+const app = require('../server');
+
+module.exports = (req, res) => {
+  return app(req, res);
+};
