@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="REKLIX — biznes, mahsulot va xizmatlaringiz uchun zamonaviy reklama bozori. Reklama joylashtiring, auditoriyangizni kengaytiring va natijalarni kuzating.">
+  <meta name="keywords" content="REKLIX, reklama, reklama joylashtirish, biznes reklama, internet reklama, O'zbekiston">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta property="og:title" content="REKLIX — Reklama bozori">
+  <meta property="og:description" content="Reklamangiz uchun yangi imkoniyatlar.">
+  <title>REKLIX — Reklama bozori</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#246bfe;--blue2:#54a4ff;--ink:#101a32;--muted:#697791;--line:#e7edf7;--bg:#f5f8ff;--white:#fff;--shadow:0 18px 55px rgba(30,76,150,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,Arial,sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button,a{cursor:pointer}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,#1758e8,#52b7ff,#8b7cff)}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(225,233,246,.85)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;letter-spacing:-1.4px}.brandmark{width:40px;height:40px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#2878ff,#1749cf);box-shadow:0 8px 20px #246bfe55}.brandmark svg{width:25px;height:25px}
+    .navlinks{display:flex;gap:28px;color:#53617a;font-size:13px;font-weight:800}.navlinks a:hover{color:var(--blue)}.navactions{display:flex;gap:10px;align-items:center}
+    .btn{border:0;border-radius:13px;padding:13px 19px;font-weight:800;font-size:13px;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover{transform:translateY(-2px)}.btn-primary{color:#fff;background:linear-gradient(135deg,#2878ff,#1754e5);box-shadow:0 10px 22px #246bfe35}.btn-light{background:#edf3ff;color:#205ee9}.btn-outline{background:#fff;border:1px solid var(--line);color:#263653}
+    .hero{padding:82px 0 70px;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;background:radial-gradient(circle,#dceaff 0,rgba(220,234,255,0) 70%);right:-120px;top:-100px;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #dce8ff;background:#fff;border-radius:999px;padding:8px 13px;color:#2867ed;font-size:11px;font-weight:900;letter-spacing:.5px}.dot{width:7px;height:7px;border-radius:50%;background:#20c58a;box-shadow:0 0 0 4px #20c58a20}
+    h1{font-size:clamp(42px,5.3vw,68px);line-height:1.07;letter-spacing:-3.7px;margin:22px 0 20px;font-weight:900}.gradient{background:linear-gradient(100deg,#1760ed,#49a9ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:16px;line-height:1.85;max-width:540px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 30px}.trust{display:flex;align-items:center;gap:13px;color:#75829a;font-size:11px;font-weight:700}.avatars{display:flex}.avatars span{width:27px;height:27px;border:2px solid white;border-radius:50%;margin-left:-7px;background:linear-gradient(135deg,#d8e7ff,#8bb8ff);display:grid;place-items:center;font-size:9px;color:#1c55bf}.avatars span:first-child{margin-left:0}
+    .visual{min-height:430px;position:relative;display:grid;place-items:center}.orb{width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fff 0,#c8ddff 28%,#6da6ff 58%,#2d64e8 78%,#1c45b5 100%);box-shadow:inset -25px -25px 50px #0d3b9c55,inset 20px 20px 35px #fff9,0 35px 85px #246bfe55;position:relative;transform:rotate(-18deg)}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #fff9;border-radius:50%;inset:35px -28px;transform:rotate(36deg)}.orb:after{inset:75px -60px;transform:rotate(-34deg);border-color:#ffffff75}.orb-logo{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:54px;font-weight:900;letter-spacing:-5px;text-shadow:0 4px 18px #1645a8aa;transform:rotate(18deg)}
+    .float-card{position:absolute;background:#fff;border:1px solid #edf2fa;border-radius:18px;padding:15px 17px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}.float-card strong{display:block;font-size:13px}.float-card small{color:#8290a7;font-size:10px}.float-icon{width:38px;height:38px;border-radius:12px;background:#edf4ff;color:#246bfe;display:grid;place-items:center;font-size:19px}.fc1{top:44px;left:0}.fc2{right:-5px;top:135px}.fc3{bottom:43px;left:40px}
+    .section{padding:75px 0}.section-head{text-align:center;max-width:660px;margin:0 auto 38px}.kicker{font-size:11px;font-weight:900;color:var(--blue);letter-spacing:1.4px;text-transform:uppercase}.section h2{font-size:clamp(29px,3.5vw,42px);letter-spacing:-1.8px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:var(--shadow)}.stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{font-size:28px;letter-spacing:-1px}.stat span{display:block;color:#8290a7;font-size:11px;font-weight:700;margin-top:5px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px #234b8710;transition:.25s}.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.feature-icon{width:49px;height:49px;border-radius:15px;background:linear-gradient(145deg,#eaf2ff,#dce9ff);display:grid;place-items:center;font-size:23px}.feature h3{font-size:17px;margin:18px 0 8px}.feature p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;display:flex;align-items:center;gap:13px;font-weight:800;font-size:12px;transition:.2s}.category:hover{border-color:#a9c8ff;transform:translateY(-3px)}.category i{font-style:normal;font-size:23px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.price-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px;position:relative}.price-card.popular{border:2px solid #347bff;box-shadow:0 18px 45px #246bfe20}.popular-tag{position:absolute;right:17px;top:17px;background:#eaf2ff;color:#246bfe;border-radius:30px;padding:6px 10px;font-size:9px;font-weight:900}.price-card h3{font-size:17px}.price-card p{color:var(--muted);font-size:12px}.price{font-size:31px;font-weight:900;letter-spacing:-1.5px;margin:20px 0}.price small{font-size:11px;color:#8290a7;letter-spacing:0}.price-card ul{list-style:none;padding:0;margin:22px 0}.price-card li{font-size:12px;color:#596780;padding:9px 0;border-bottom:1px solid #f0f3f9}.price-card li:before{content:"✓";color:#1eb980;font-weight:900;margin-right:9px}
+    .cta{background:linear-gradient(120deg,#1553d9,#287cff 60%,#58b2ff);border-radius:27px;padding:45px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 25px 55px #246bfe35}.cta h2{font-size:32px;letter-spacing:-1.5px;margin:0 0 10px}.cta p{color:#e0edff;font-size:13px;margin:0}.cta .btn{background:#fff;color:#1d5ee7;white-space:nowrap}
+    .faq{max-width:800px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:10px 0}.faq summary{font-weight:800;font-size:13px;cursor:pointer}.faq details p{font-size:12px;line-height:1.8;color:var(--muted)}
+    footer{background:#101a32;color:#fff;padding:48px 0 25px;margin-top:70px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footbrand p{color:#a8b5cb;font-size:12px;line-height:1.8;max-width:320px}.footcol b{font-size:12px}.footcol a{display:block;color:#a8b5cb;font-size:11px;margin-top:13px}.copyright{border-top:1px solid #26334e;margin-top:35px;padding-top:20px;color:#8796b1;font-size:10px;display:flex;justify-content:space-between;gap:15px}
+    .modal{position:fixed;inset:0;background:#0b1731a8;backdrop-filter:blur(8px);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modalbox{width:min(440px,100%);background:#fff;border-radius:24px;padding:30px;box-shadow:0 25px 90px #061a4380;position:relative}.close{position:absolute;right:18px;top:17px;border:0;background:#f1f5fc;width:33px;height:33px;border-radius:10px;font-size:18px}.modalbox h2{margin:5px 0;font-size:25px;letter-spacing:-1px}.modalbox>p{color:var(--muted);font-size:12px;line-height:1.7}.tabs{display:flex;background:#f1f5fc;padding:4px;border-radius:12px;margin:20px 0}.tabs button{flex:1;border:0;background:transparent;padding:10px;border-radius:9px;font-weight:800;color:#71809a;font-size:12px}.tabs button.active{background:#fff;color:#246bfe;box-shadow:0 3px 10px #203c6a12}.field{margin:12px 0}.field label{display:block;font-size:11px;font-weight:800;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe7f3;border-radius:11px;padding:13px;outline:none;font-size:12px;background:#fbfcff}.field input:focus,.field select:focus{border-color:#4386ff;box-shadow:0 0 0 3px #4386ff18}.wide{width:100%;margin-top:10px}.notice{font-size:10px!important;color:#8290a7!important;text-align:center;margin-top:14px}
+    .dashboard{display:none;min-height:70vh;padding:45px 0}.dashhead{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:25px}.dashgrid{display:grid;grid-template-columns:230px 1fr;gap:20px}.sidebar,.dashmain{background:#fff;border:1px solid var(--line);border-radius:19px;padding:20px}.sidebar button{display:block;width:100%;text-align:left;padding:12px;border:0;border-radius:10px;background:transparent;color:#61708a;font-weight:800;font-size:12px;margin:4px 0}.sidebar button.active,.sidebar button:hover{background:#edf4ff;color:#246bfe}.dashmain h2{margin:0 0 8px}.dashmain>p{color:var(--muted);font-size:12px}.dashstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.dashstat{padding:18px;background:#f5f8ff;border-radius:14px}.dashstat b{font-size:23px}.dashstat span{display:block;color:#8290a7;font-size:10px;margin-top:5px}.adform{max-width:650px}.adform textarea{min-height:90px;resize:vertical}
+
+    .four-plans{grid-template-columns:repeat(4,1fr)}.plan-mark{display:inline-flex;align-items:center;border-radius:30px;padding:6px 10px;font-size:9px;font-weight:900;letter-spacing:.5px;margin-bottom:9px}.free-mark{background:#eef2f7;color:#65738a}.start-mark{background:#eaf3ff;color:#2870e9}.pro-mark{background:#e9eaff;color:#5b55dc}.business-mark{background:#e5f8f3;color:#128765}
+    .paybox{background:#f4f7fd;border:1px solid #e2eaf7;border-radius:14px;padding:15px;margin:15px 0}.paybox strong{font-size:13px}.paybox p{font-size:11px;color:#66758f;line-height:1.7;margin:7px 0}.copyrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.copyrow code{font-size:12px;font-weight:900;letter-spacing:1px;background:#fff;padding:10px;border-radius:8px}.uploadbox{border:1px dashed #9cb8e9;border-radius:12px;padding:16px;background:#f8fbff}.uploadbox input{font-size:11px;max-width:100%}.preview{max-width:100%;max-height:190px;display:none;margin-top:12px;border-radius:10px}.admin-table{width:100%;border-collapse:collapse;font-size:11px}.admin-table th,.admin-table td{padding:11px 8px;text-align:left;border-bottom:1px solid #edf1f7;vertical-align:top}.admin-table th{color:#71809a}.proof-thumb{width:75px;height:55px;object-fit:cover;border-radius:7px;cursor:pointer}.status-pill{display:inline-block;border-radius:30px;padding:5px 8px;background:#fff4dc;color:#a66b00;font-size:9px;font-weight:900}.admin-actions{display:flex;gap:6px;flex-wrap:wrap}.admin-actions select{max-width:110px;padding:7px;border:1px solid #dfe7f3;border-radius:8px;font-size:10px}.admin-actions button{border:0;border-radius:8px;padding:7px 9px;background:#eaf2ff;color:#205ee9;font-size:10px;font-weight:800}.admin-shell{padding:42px 0;min-height:70vh}.admin-shell[hidden]{display:none}
+    @media(max-width:1000px){.four-plans{grid-template-columns:1fr 1fr}}@media(max-width:560px){.four-plans{grid-template-columns:1fr}}
+
+    @media(max-width:850px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr;gap:10px}.hero{padding-top:55px}.visual{min-height:360px}.orb{width:260px;height:260px}.orb-logo{font-size:44px}.cards,.pricing{grid-template-columns:1fr 1fr}.categories{grid-template-columns:1fr 1fr}.footgrid{grid-template-columns:1fr 1fr}.dashgrid{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:68px}.brand{font-size:21px}.brandmark{width:36px;height:36px}.navactions .btn{padding:10px 12px;font-size:11px}.navactions .btn-outline{display:none}h1{letter-spacing:-2.5px}.hero p{font-size:14px}.visual{min-height:315px}.orb{width:220px;height:220px}.fc1{left:-4px;top:25px}.fc2{right:-5px;top:125px}.fc3{left:0;bottom:15px}.float-card{padding:10px 12px}.float-icon{width:31px;height:31px}.float-card strong{font-size:11px}.float-card small{font-size:9px}.stats{grid-template-columns:1fr 1fr;gap:20px}.stat:nth-child(2){border:0}.stat b{font-size:23px}.cards,.pricing{grid-template-columns:1fr}.categories{gap:9px}.category{padding:14px 11px;font-size:10px;gap:8px}.category i{font-size:19px}.section{padding:55px 0}.cta{padding:28px;display:block}.cta h2{font-size:26px}.cta .btn{margin-top:20px}.footgrid{grid-template-columns:1fr 1fr}.copyright{display:block;line-height:2}.dashstats{grid-template-columns:1fr}.modalbox{padding:25px 20px}}
+
+    /* REKLIX 3D polish */
+    .brandmark{transform:perspective(500px) rotateY(-16deg) rotateX(9deg);box-shadow:inset 3px 3px 7px #ffffff70,inset -5px -6px 10px #082d9b66,0 9px 0 #123da9,0 16px 25px #246bfe44}
+    .btn{transform:translateY(0);box-shadow:0 5px 0 rgba(20,67,166,.13),0 12px 24px rgba(36,107,254,.12)}
+    .btn-primary{box-shadow:inset 0 1px 0 #ffffff70,0 5px 0 #1244bd,0 14px 28px #246bfe35}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 #ffffff70,0 7px 0 #1244bd,0 18px 32px #246bfe45}
+    .price-card,.feature,.dashmain,.sidebar,.stats{box-shadow:0 18px 40px rgba(29,75,150,.10),inset 0 1px 0 #fff}
+    .price-card{transform:perspective(900px) rotateX(1deg);transition:transform .25s,box-shadow .25s}
+    .price-card:hover{transform:perspective(900px) rotateX(0) translateY(-7px);box-shadow:0 28px 55px rgba(29,75,150,.17)}
+    .orb{animation:orbFloat 7s ease-in-out infinite}
+    @keyframes orbFloat{0%,100%{transform:translateY(0) rotate(-18deg)}50%{transform:translateY(-13px) rotate(-12deg)}}
+    .quota-panel{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0;padding:15px;border:1px solid #dce8ff;border-radius:16px;background:linear-gradient(135deg,#fff,#eef5ff);box-shadow:0 10px 25px #246bfe12}
+    .quota-chip{padding:8px 12px;border-radius:11px;background:#fff;border:1px solid #e4ecfa;font-size:11px;font-weight:800;color:#31517f}
+    .vip-mark{background:linear-gradient(120deg,#fff1c8,#ffe09a);color:#986000}
+    .plan-mark{box-shadow:inset 0 1px 0 #ffffffaa,0 3px 8px #152f6415}
+  
+    /* REKLIX depth layer */
+    .brandmark{transform:perspective(500px) rotateX(8deg) rotateY(-12deg);box-shadow:inset 0 2px 3px #ffffff88,0 9px 0 #123da8,0 16px 26px #246bfe38}
+    .btn-primary{transform:translateY(0);box-shadow:0 5px 0 #1745b4,0 12px 24px #246bfe38}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 0 #1745b4,0 17px 28px #246bfe40}
+    .feature,.price-card,.dashstat,.modalbox{box-shadow:0 14px 0 rgba(30,76,150,.035),0 22px 48px rgba(30,76,150,.10);transform:translateZ(0)}
+    .hero-visual,.hero-card,.mockup{filter:drop-shadow(0 24px 24px rgba(31,83,174,.12))}
+    .price-card:hover,.feature:hover{transform:translateY(-5px);transition:transform .25s,box-shadow .25s}
+
+
+    .public-ads-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1200px;margin:0 auto}
+    .public-ad-card{background:#fff;border:1px solid #e2eaf7;border-radius:20px;padding:20px;box-shadow:0 15px 35px rgba(29,75,150,.09);min-width:0}
+    .ad-image-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}.ad-image-gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px;background:#edf2fa}.public-ad-top{display:flex;align-items:center;gap:10px;margin-bottom:15px}.ad-avatar{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;color:#fff;font-weight:900;background:linear-gradient(145deg,#2b7bff,#1749c7);box-shadow:0 5px 0 #1744a8}
+    .public-ad-top small{display:block;color:#8290a7;font-size:10px;margin-top:3px}.ad-status{margin-left:auto;font-size:9px;color:#2371df;background:#edf4ff;padding:6px 8px;border-radius:20px}
+    .public-ad-card h3{font-size:18px;margin:8px 0}.public-ad-card>p{font-size:12px;line-height:1.8;color:#65738a;white-space:pre-wrap;overflow-wrap:anywhere}
+    .ad-contact{display:inline-block;color:#246bfe;font-size:11px;font-weight:900;margin:5px 0 10px}.ad-social{display:flex;gap:17px;align-items:center;border-top:1px solid #edf1f7;padding:12px 0 8px;color:#8290a7;font-size:11px}
+    .like-btn{border:0;background:#f0f5ff;color:#466080;border-radius:10px;padding:8px 12px;font-size:11px;font-weight:900}.like-btn.liked{background:#fff0f3;color:#e33e67}
+    .comments-list{display:grid;gap:7px;margin:4px 0 10px}.comment-item{background:#f7f9fd;border-radius:9px;padding:8px 10px;font-size:10px;display:grid;gap:3px}.comment-item b{color:#31517f}.comment-item span{color:#596780;overflow-wrap:anywhere}
+    .comment-form{display:flex;gap:7px}.comment-form input{min-width:0;flex:1;border:1px solid #e1e9f6;border-radius:10px;padding:10px;font-size:11px}.comment-form button{border:0;border-radius:10px;padding:0 12px;background:#246bfe;color:white;font-size:10px;font-weight:900}
+    .plan-modal-box{width:min(960px,100%)}.plan-modal-box .pricing{margin-top:18px}.plan-modal-box .price-card{padding:18px}.plan-modal-box .price{font-size:24px}
+    @media(max-width:980px){.public-ads-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}\n
+    .profile-avatar-large,.user-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;display:inline-grid;place-items:center;flex:0 0 auto;background:linear-gradient(145deg,#2b7bff,#1749c7);color:white;font-weight:900;overflow:hidden}
+    .profile-avatar-large{width:84px;height:84px;border-radius:26px;font-size:32px;box-shadow:0 9px 24px #246bfe35}
+    .avatar-click,.profile-link{border:0;background:none;padding:0;color:inherit;cursor:pointer;text-align:left}
+    .avatar-click:hover .user-avatar,.profile-link:hover{text-decoration:underline;filter:brightness(1.04)}
+    .public-ad-top .ad-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;padding:0;cursor:pointer}
+    .public-ad-top .ad-avatar img{width:100%;height:100%;object-fit:cover}
+    .chat-person{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+    .chat-person .user-avatar{width:32px;height:32px;font-size:12px}
+    .chat-person button{font-weight:800;font-size:12px}
+    .chat-bubble .chat-person{margin:0 0 5px}
+    .avatar-upload-label{font-size:11px;padding:8px 12px}
+
+    @media(max-width:700px){.public-ads-grid{grid-template-columns:1fr}.plan-modal-box .four-plans{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.plan-modal-box .four-plans{grid-template-columns:1fr}}
+
+ 
+    .chat-shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:560px;background:#fff;border:1px solid #e3ebf8;border-radius:22px;overflow:hidden;box-shadow:0 18px 45px #214b8812}
+    .chat-side{padding:16px;background:#f7f9fe;border-right:1px solid #e8eef8}.chat-side h3{font-size:12px;color:#7c8ba5;margin:22px 8px 10px;text-transform:uppercase;letter-spacing:.08em}
+    .chat-room,.conversation-btn{display:block;width:100%;text-align:left;padding:13px 12px;border:0;border-radius:12px;background:transparent;color:#31435f;font-weight:800;cursor:pointer;margin-bottom:6px}
+    .chat-room.active,.conversation-btn.active{background:#e9f1ff;color:#246bfe}.conversation-btn small{display:block;color:#8492a8;font-weight:500;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .chat-main{display:flex;flex-direction:column;min-width:0}.chat-head{padding:17px 20px;border-bottom:1px solid #edf1f7;font-weight:900;color:#1c2b45}
+    .chat-messages{height:440px;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(#fff,#f9fbff)}
+    .chat-bubble{max-width:78%;padding:11px 14px;border-radius:15px;background:#edf3ff;color:#263956;align-self:flex-start;overflow-wrap:anywhere;font-size:13px}
+    .chat-bubble.mine{background:#246bfe;color:#fff;align-self:flex-end}.chat-bubble small{display:block;font-size:9px;opacity:.7;margin-top:5px}
+    .chat-compose{display:flex;gap:9px;padding:14px;border-top:1px solid #edf1f7}.chat-compose input{flex:1;min-width:0;border:1px solid #dce6f5;border-radius:12px;padding:12px}.chat-muted{font-size:12px;color:#8b98ad;padding:8px}
+    .collab-btn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;border:0;border-radius:10px;padding:9px 12px;background:#eaf2ff;color:#2164dc;font-size:11px;font-weight:900;cursor:pointer}
+
+    .profile-avatar-large,.user-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;display:inline-grid;place-items:center;flex:0 0 auto;background:linear-gradient(145deg,#2b7bff,#1749c7);color:white;font-weight:900;overflow:hidden}
+    .profile-avatar-large{width:84px;height:84px;border-radius:26px;font-size:32px;box-shadow:0 9px 24px #246bfe35}
+    .avatar-click,.profile-link{border:0;background:none;padding:0;color:inherit;cursor:pointer;text-align:left}
+    .avatar-click:hover .user-avatar,.profile-link:hover{text-decoration:underline;filter:brightness(1.04)}
+    .public-ad-top .ad-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;padding:0;cursor:pointer}
+    .public-ad-top .ad-avatar img{width:100%;height:100%;object-fit:cover}
+    .chat-person{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+    .chat-person .user-avatar{width:32px;height:32px;font-size:12px}
+    .chat-person button{font-weight:800;font-size:12px}
+    .chat-bubble .chat-person{margin:0 0 5px}
+    .avatar-upload-label{font-size:11px;padding:8px 12px}
+
+    @media(max-width:700px){.chat-shell{grid-template-columns:1fr}.chat-side{border-right:0;border-bottom:1px solid #e8eef8}.chat-messages{height:360px}}
+\n  
+
+/* Dedicated REKLIX admin control center */
+.admin-shell{width:min(1320px,calc(100% - 36px));margin:28px auto 70px!important}
+.admin-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start}
+.admin-sidebar{position:sticky;top:100px;background:#101b35;border-radius:22px;padding:18px;box-shadow:0 18px 45px rgba(13,31,70,.2);color:#fff}
+.admin-brand{display:flex;align-items:center;gap:10px;padding:7px 8px 20px;border-bottom:1px solid #ffffff20;margin-bottom:16px;font-weight:900;font-size:18px}
+.admin-brand-mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#398cff,#1552e7);box-shadow:0 7px 18px #246bfe70}
+.admin-nav{display:grid;gap:7px}.admin-nav button{border:0;border-radius:12px;background:transparent;color:#c5d1e8;text-align:left;padding:13px 14px;font-weight:800;font-size:13px;cursor:pointer;transition:.18s}
+.admin-nav button:hover,.admin-nav button.active{background:linear-gradient(100deg,#246bfe,#368cff);color:#fff;box-shadow:0 8px 20px #246bfe35}
+.admin-side-foot{border-top:1px solid #ffffff20;margin-top:18px;padding:16px 8px 4px;color:#aab9d5;font-size:11px;line-height:1.7}
+.admin-main{min-width:0}.admin-topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.admin-eyebrow{font-size:11px;letter-spacing:1.5px;font-weight:900;color:#246bfe}.admin-title{font-size:30px;letter-spacing:-1.3px;margin:5px 0}.admin-subtitle{font-size:13px;color:var(--muted);margin:0}
+.admin-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:18px 0}
+.admin-stat{background:#fff;border:1px solid #e8eef9;border-radius:18px;padding:19px;box-shadow:0 10px 28px rgba(30,76,150,.06);position:relative;overflow:hidden}
+.admin-stat:after{content:"";position:absolute;width:85px;height:85px;border-radius:50%;right:-30px;top:-32px;background:linear-gradient(145deg,#e7f0ff,#f5f8ff)}
+.admin-stat small{display:block;color:#73819a;font-size:11px;font-weight:800}.admin-stat b{display:block;font-size:29px;letter-spacing:-1px;margin-top:8px}.admin-stat i{font-style:normal;color:#246bfe;font-size:18px;margin-right:7px}
+.admin-content-card{background:#fff;border:1px solid #e8eef9;border-radius:20px;padding:22px;box-shadow:0 12px 35px rgba(30,76,150,.06);margin-bottom:18px;min-width:0}
+.admin-content-card h2{font-size:19px;margin:0 0 7px}.admin-content-card>p{color:var(--muted);font-size:12px;margin:0 0 18px}
+.admin-table{width:100%;border-collapse:collapse;min-width:720px}.admin-table th{background:#f3f7ff;color:#52617b;font-size:11px;text-transform:uppercase;letter-spacing:.5px;text-align:left;padding:13px}.admin-table td{padding:13px;border-bottom:1px solid #edf1f8;font-size:12px;vertical-align:middle}.admin-table tr:hover td{background:#fbfcff}
+.admin-panel-view[hidden]{display:none!important}.admin-quick-actions{display:flex;gap:10px;flex-wrap:wrap}.admin-quick-actions button{border:1px solid #e5edfb;background:#f5f8ff;border-radius:12px;padding:12px 15px;color:#235fe8;font-weight:800;cursor:pointer}
+.admin-empty{padding:30px;text-align:center;color:#8290a8;background:#f7f9fd;border-radius:14px;font-size:13px}
+.admin-shell .adform{max-width:620px}.admin-shell .field input{background:#f9fbff}
+@media(max-width:900px){.admin-layout{grid-template-columns:1fr}.admin-sidebar{position:static}.admin-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.admin-stat-grid{grid-template-columns:1fr 1fr}.admin-stat{padding:14px}.admin-stat b{font-size:23px}.admin-content-card{padding:15px}.admin-title{font-size:25px}}
+
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="REKLIX bosh sahifa">
+      <span class="brandmark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M7 24V8h9.2c4.1 0 6.5 2.1 6.5 5.5 0 2.5-1.4 4.3-3.8 5.1L24 24h-6.2l-4.3-4.9h-1V24H7Zm5.5-9.2h3.2c1.1 0 1.7-.4 1.7-1.3s-.6-1.3-1.7-1.3h-3.2v2.6Z" fill="white"/><path d="m23 7 2 2-2 2" stroke="#BBD8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      REKLIX
+    </a>
+    <nav class="navlinks"><a href="#imkoniyatlar">Imkoniyatlar</a><a href="#tariflar">Tariflar</a><a href="#savollar">Savollar</a></nav>
+    <div class="navactions" id="navActions"><button class="btn btn-outline" id="navLoginBtn" onclick="openAuth('login')">Kirish</button><button class="btn btn-primary" id="navRegisterBtn" onclick="openAuth('register')">Ro‘yxatdan o‘tish <span>→</span></button><button class="btn btn-outline" id="chatNavBtn" style="display:none" onclick="openChatPage()">Chat</button><button class="btn btn-primary" id="profileNavBtn" style="display:none" onclick="openProfilePage()">Profil</button></div>
+  </div>
+</header>
+
+<main id="landing">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> YANGI AVLOD REKLAMA BOZORI</div>
+        <h1>Reklamangizga<br><span class="gradient">yangi maydon.</span></h1>
+        <p>Mahsulot, xizmat yoki biznesingizni kerakli auditoriyaga taniting. REKLIX — reklama beruvchilar va mijozlar uchrashadigan zamonaviy platforma.</p>
+        <div class="hero-buttons"><button class="btn btn-primary" onclick="openAuth('register')">Reklama joylashtirish <span>→</span></button><a class="btn btn-light" href="#imkoniyatlar">Platformani o‘rganish</a></div>
+        <div class="trust"><div class="avatars"><span>R</span><span>A</span><span>M</span><span>+</span></div><span>Biznesingizni internetda tanitish uchun yangi imkoniyat</span></div>
+      </div>
+      <div class="visual" aria-label="REKLIX 3D logotip tasviri">
+        <div class="orb"><div class="orb-logo">R.</div></div>
+        <div class="float-card fc1"><div class="float-icon">↗</div><div><strong>Ko‘proq ko‘rinish</strong><small>Brendingizni taniting</small></div></div>
+        <div class="float-card fc2"><div class="float-icon">◎</div><div><strong>Reklama nazorati</strong><small>Natijalarni kuzating</small></div></div>
+        <div class="float-card fc3"><div class="float-icon">✦</div><div><strong>Bitta qulay platforma</strong><small>Reklama boshqaruvi</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="barcha-reklamalar" style="background:#f0f5ff">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">REKLIX BOZORI</div><h2>E’lonlar va xizmatlar</h2><p>Mahsulotlar, xizmatlar va hamkorlik takliflari. E’lon egasiga yozing, savol bering yoki birga ishlashni boshlang.</p></div>
+      <div id="publicAdsGrid" class="public-ads-grid"></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:25px">
+    <div class="stats">
+      <div class="stat"><b>24/7</b><span>Onlayn foydalanish</span></div>
+      <div class="stat"><b>1 joy</b><span>Reklama boshqaruvi</span></div>
+      <div class="stat"><b>3 format</b><span>Rasm, video va matn</span></div>
+      <div class="stat"><b>Oson</b><span>Qulay boshqaruv</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="imkoniyatlar">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">NIMA UCHUN REKLIX?</div><h2>Reklama berish endi osonroq</h2><p>Reklama kampaniyangizni bitta kabinetdan tayyorlang, yuboring va moderatsiya holatini kuzating.</p></div>
+      <div class="cards">
+        <article class="feature"><div class="feature-icon">🎯</div><h3>Maqsadli reklama</h3><p>Reklamangiz uchun mos yo‘nalish va formatni tanlang. Auditoriya sozlamalari bosqichma-bosqich kengaytiriladi.</p></article>
+        <article class="feature"><div class="feature-icon">📊</div><h3>Tushunarli statistika</h3><p>Ko‘rishlar, bosishlar va kampaniya holatini shaxsiy kabinetingizda kuzatish imkoniyati.</p></article>
+        <article class="feature"><div class="feature-icon">🛡️</div><h3>Moderatsiya</h3><p>Reklamalar e’lon qilinishidan oldin platforma qoidalariga muvofiq tekshiruvdan o‘tadi.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tariflar">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">TARIFLAR</div><h2>O‘zingizga mos tarifni tanlang</h2><p>Quyidagi narxlar hozircha namuna. Haqiqiy to‘lov tizimi ulangach, tariflar va hisob-kitoblar server orqali boshqariladi.</p></div>
+      <div class="pricing four-plans">
+        <article class="price-card"><span class="plan-mark free-mark">◇ BEPUL</span><h3>FREE</h3><p>Platformani sinab ko‘rish uchun</p><div class="price">0 <small>so‘m / doimiy</small></div><ul><li>Kuniga 1 ta reklama</li><li>Matn va rasm formati</li><li>Oddiy ko‘rib chiqish</li><li>Asosiy profil</li></ul><button class="btn btn-outline wide" onclick="choosePlan('FREE')">Bepul boshlash</button></article>
+        <article class="price-card"><span class="plan-mark start-mark">✦ START</span><h3>START</h3><p>Kichik bizneslar uchun</p><div class="price">29 000 <small>so‘m / namuna</small></div><ul><li>Kuniga 3 ta reklama</li><li>Rasm va matn formati</li><li>Reklama statistikasi</li><li>Oddiy navbat</li></ul><button class="btn btn-outline wide" onclick="choosePlan('START')">START olish</button></article>
+        <article class="price-card popular"><span class="popular-tag">✦ ENG OMMABOP</span><span class="plan-mark pro-mark">♛ PRO</span><h3>PRO</h3><p>Ko‘proq auditoriyaga chiqish uchun</p><div class="price">79 000 <small>so‘m / namuna</small></div><ul><li>Kuniga 5 ta reklama</li><li>Rasm va video formati</li><li>Ustuvor moderatsiya navbati</li><li>Kengaytirilgan statistika</li></ul><button class="btn btn-primary wide" onclick="choosePlan('PRO')">PRO olish →</button></article>
+        <article class="price-card"><span class="plan-mark vip-mark">✦ VIP</span><h3>VIP</h3><p>Cheklovsiz reklama joylashtirish</p><div class="price">299 000 <small>so‘m / namuna</small></div><ul><li>Kuniga cheklovsiz reklama</li><li>Barcha reklama formatlari</li><li>Eng ustuvor ko‘rib chiqish</li><li>VIP profil belgisi</li></ul><button class="btn btn-outline wide" onclick="choosePlan('VIP')">VIP olish</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap"><div class="cta"><div><h2>Reklamangizni bugun boshlang.</h2><p>REKLIX’da akkaunt yarating va reklama joylashtirish uchun ariza yuboring.</p></div><button class="btn" onclick="openAuth('register')">Bepul ro‘yxatdan o‘tish →</button></div></section>
+
+  <section class="section" id="savollar">
+    <div class="wrap"><div class="section-head"><div class="kicker">YORDAM</div><h2>Ko‘p beriladigan savollar</h2></div>
+      <div class="faq">
+        <details><summary>REKLIX’da reklama joylashtirish uchun akkaunt kerakmi?</summary><p>Ha. Reklama yaratish, ariza holatini ko‘rish va shaxsiy kabinetdan foydalanish uchun ro‘yxatdan o‘tish yoki tizimga kirish talab qilinadi. Ochiq bosh sahifani esa hamma ko‘ra oladi.</p></details>
+        <details><summary>Qanday reklama formatlari qo‘llab-quvvatlanadi?</summary><p>Platforma rasm, video va matnli reklama formatlarini qo‘llash uchun rejalashtirilgan. Fayl hajmi va formatlari server qismi tayyorlanganda belgilanadi.</p></details>
+        <details><summary>Reklama darhol saytda chiqadimi?</summary><p>Yo‘q. Reklama avval moderatsiyaga yuboriladi. Tasdiqlangandan keyingina e’lon qilish jarayoni boshlanadi.</p></details>
+        <details><summary>To‘lovni qanday amalga oshiraman?</summary><p>To‘lov provayderi ulanmagan bo‘lsa, bu demo sahifada haqiqiy pul yechilmaydi. Ishga tushirishda xavfsiz to‘lov integratsiyasi alohida sozlanadi.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="profilePage" class="section" style="display:none;min-height:75vh;padding-top:38px">
+<div class="wrap">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:24px">
+<div><div class="kicker">SHAXSIY PROFIL</div><h1 style="font-size:36px;letter-spacing:-1.5px;margin:8px 0">Profilim</h1><p style="color:var(--muted);font-size:13px;margin:0">Akkauntingiz va joylashtirgan reklamalaringiz.</p></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-outline" onclick="backToHome()">← Bosh sahifa</button><button class="btn btn-primary" onclick="openPlanModal()">♛ Tariflarim</button><button class="btn btn-outline" onclick="logout()">Chiqish</button></div></div>
+<div class="feature" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px">
+<div id="profileAvatar" class="profile-avatar-large">R</div>
+<div style="flex:1;min-width:180px"><h2 id="profileName" style="margin:0 0 5px">Foydalanuvchi</h2><p id="profileEmail" style="margin:0;color:var(--muted);font-size:13px"></p><div id="profilePlan" style="margin-top:10px"></div><label class="btn btn-outline avatar-upload-label" for="avatarUpload" style="display:inline-flex;margin-top:12px;cursor:pointer">📷 Profil rasmini o‘zgartirish</label><input id="avatarUpload" type="file" accept="image/png,image/jpeg,image/webp" hidden onchange="uploadProfileAvatar(event)"></div>
+<div class="dashstat"><b id="profileAdCount">0</b><span>Mening reklamalarim</span></div></div>
+<div class="feature"><h2 style="margin-top:0">Mening reklamalarim</h2><p style="color:var(--muted);font-size:13px">Siz joylashtirgan barcha reklamalar.</p><div id="profileAds" class="public-ads-grid"></div></div>
+</div></section>
+
+<section id="chatPage" class="section" style="display:none;min-height:78vh;padding:32px 0">
+<div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px"><div><div class="kicker">REKLIX MESSENGER</div><h1 style="font-size:34px;margin:7px 0">Chatlar</h1><p style="color:var(--muted);margin:0">Global suhbat va reklama egasi bilan alohida muloqot.</p></div><button class="btn btn-outline" onclick="closeChatPage()">← Bosh sahifa</button></div>
+<div class="chat-shell">
+<aside class="chat-side"><button class="chat-room active" onclick="openGlobalChat()">🌐 Global chat</button><h3>Shaxsiy chatlar</h3><div id="conversationList"><p class="chat-muted">Hozircha suhbatlar yo‘q.</p></div></aside>
+<div class="chat-main"><div class="chat-head" id="chatHead">🌐 Global chat</div><div class="chat-messages" id="chatMessages"></div><form class="chat-compose" id="chatCompose" onsubmit="sendChatMessage(event)"><input id="chatInput" maxlength="1000" placeholder="Xabar yozing..." required><button class="btn btn-primary">Yuborish</button></form></div>
+</div></div></section>
+<section class="dashboard wrap" id="dashboard">
+  <div class="dashhead"><div><div class="kicker">SHAXSIY KABINET</div><h1 style="font-size:34px;letter-spacing:-1.5px;margin:7px 0">Xush kelibsiz, <span class="gradient" id="userName">foydalanuvchi</span></h1><p style="color:var(--muted);font-size:12px">Reklamalaringizni shu yerdan boshqaring.</p></div><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn btn-primary" onclick="openPlanModal()">♛ Tariflarim</button><button class="btn btn-outline" onclick="logout()">Chiqish</button></div></div>
+  <div class="dashgrid">
+    <aside class="sidebar"><button class="active" onclick="showDashTab('overview',this)">▦ Umumiy ko‘rinish</button><button onclick="showDashTab('create',this)">＋ Reklama yaratish</button><button onclick="showDashTab('ads',this)">▤ Mening reklamalarim</button><button onclick="showDashTab('feed',this)">🌐 Barcha reklamalar</button><button onclick="showDashTab('profile',this)">◉ Profil</button></aside>
+    <div class="dashmain" id="dashContent"><h2>Umumiy ko‘rinish</h2><p>Reklama arizalaringiz va kunlik limitingiz shu yerda ko‘rinadi.</p><div id="quotaPanel" class="quota-panel"></div><div class="dashstats"><div class="dashstat"><b id="adCount">0</b><span>Reklama arizalari</span></div><div class="dashstat"><b>—</b><span>Ko‘rishlar</span></div><div class="dashstat"><b>—</b><span>Faol kampaniyalar</span></div></div><button class="btn btn-primary" onclick="showDashTab('create')">＋ Reklama yaratish</button></div>
+  </div>
+</section>
+
+
+<section class="admin-shell" id="adminPanel" hidden>
+ <div class="admin-layout">
+  <aside class="admin-sidebar">
+   <div class="admin-brand"><span class="admin-brand-mark">R.</span><span>REKLIX <small style="display:block;color:#9fb3d7;font-size:9px;letter-spacing:1.8px">CONTROL CENTER</small></span></div>
+   <nav class="admin-nav">
+    <button class="active" data-admin-tab="overview" onclick="showAdminTab('overview',this)">▦ Umumiy panel</button>
+    <button data-admin-tab="payments" onclick="showAdminTab('payments',this)">▣ To‘lovlar</button>
+    <button data-admin-tab="users" onclick="showAdminTab('users',this)">♙ Foydalanuvchilar</button>
+    <button data-admin-tab="reports" onclick="showAdminTab('reports',this);renderAdminReports()">⚑ Shikoyatlar</button>
+    <button data-admin-tab="settings" onclick="showAdminTab('settings',this)">⚙ Sozlamalar</button>
+   </nav>
+   <div class="admin-side-foot">Himoyalangan administrator muhiti.<br>REKLIX Admin Control Center</div>
+  </aside>
+  <main class="admin-main">
+   <div class="admin-topbar"><div><div class="admin-eyebrow">ADMINISTRATOR / BOSHQARUV</div><h1 class="admin-title" id="adminPageTitle">Umumiy panel</h1><p class="admin-subtitle" id="adminPageSubtitle">Platforma holati va asosiy ko‘rsatkichlar.</p></div><div class="admin-quick-actions"><button onclick="renderAdmin()">↻ Yangilash</button><button class="btn btn-outline" onclick="closeAdmin()">Saytga qaytish</button><button class="btn btn-primary" onclick="logout()">Chiqish</button></div></div>
+   <section class="admin-panel-view" id="adminOverview">
+    <div class="admin-stat-grid">
+     <div class="admin-stat"><small>JAMI FOYDALANUVCHILAR</small><b id="adminStatUsers">0</b></div>
+     <div class="admin-stat"><small>TO‘LOV SO‘ROVLARI</small><b id="adminStatPayments">0</b></div>
+     <div class="admin-stat"><small>KUTILAYOTGAN TO‘LOVLAR</small><b id="adminStatPending">0</b></div>
+     <div class="admin-stat"><small>ADMIN AKKAUNTLARI</small><b id="adminStatAdmins">0</b></div>
+    </div>
+    <div class="admin-content-card"><h2>Tezkor boshqaruv</h2><p>Eng ko‘p ishlatiladigan admin bo‘limlariga o‘ting.</p><div class="admin-quick-actions"><button onclick="showAdminTab('payments')">To‘lovlarni tekshirish →</button><button onclick="showAdminTab('users')">Foydalanuvchilar →</button><button onclick="showAdminTab('settings')">Karta sozlamalari →</button></div></div>
+    <div class="admin-content-card"><h2>Oxirgi to‘lov so‘rovlari</h2><div id="adminRecentPayments"></div></div>
+   </section>
+   <section class="admin-panel-view" id="adminPayments" hidden><div class="admin-content-card"><h2>To‘lov so‘rovlari</h2><p>Yuborilgan cheklarni ko‘ring, tekshiring va tarifni faollashtiring.</p><div id="adminRequests"></div></div></section>
+   <section class="admin-panel-view" id="adminUsers" hidden><div class="admin-content-card"><h2>Foydalanuvchilar</h2><p>Akkauntlar va tariflarni boshqaring.</p><div id="adminUsersTable"></div></div></section>
+   <section class="admin-panel-view" id="adminReports" hidden><div class="admin-content-card"><h2>Shikoyatlar</h2><p>Yangi xabarlarni tekshiring, holatini belgilang va admin izohini kiriting.</p><div id="adminReportsTable"></div></div></section>
+   <section class="admin-panel-view" id="adminSettings" hidden><div class="admin-content-card"><h2>To‘lov rekvizitlari</h2><p>Mijozlarga ko‘rsatiladigan karta ma’lumotlarini shu yerdan boshqaring.</p><div class="adform"><div class="field"><label>Karta egasi</label><input id="receiverName" placeholder="Ism Familiya"></div><div class="field"><label>Karta raqami</label><input id="receiverCard" inputmode="numeric" maxlength="23" placeholder="0000 0000 0000 0000"></div><button class="btn btn-primary" onclick="savePaymentDetails()">Rekvizitlarni saqlash</button><p style="font-size:10px;color:#8995a9;line-height:1.7">Karta rekvizitlari faqat administrator tomonidan boshqariladi.</p></div></div></section>
+  </main>
+ </div>
+</section>
+
+<footer><div class="wrap"><div class="footgrid">
+  <div class="footbrand"><a class="brand" href="#" style="color:white"><span class="brandmark">R.</span> REKLIX</a><p>Biznes, mahsulot va xizmatlar uchun zamonaviy reklama bozori. Reklamangiz uchun yangi maydon.</p></div>
+  <div class="footcol"><b>Platforma</b><a href="#imkoniyatlar">Imkoniyatlar</a><a href="#tariflar">Tariflar</a></div>
+  <div class="footcol"><b>Hisob</b><a href="#" onclick="openAuth('login');return false">Kirish</a><a href="#" onclick="openAuth('register');return false">Ro‘yxatdan o‘tish</a><a href="#savollar">Yordam</a><a href="#" onclick="openAdmin();return false">Admin panel</a></div>
+</div><div class="copyright"><span>© 2026 REKLIX. Barcha huquqlar himoyalangan.</span><span>Reklama bozori • O‘zbekiston</span></div></div></footer>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="modalbox"><button class="close" onclick="closeAuth()" aria-label="Yopish">×</button>
+    <div class="brand" style="font-size:20px;margin-bottom:20px"><span class="brandmark" style="width:34px;height:34px;border-radius:10px">R.</span> REKLIX</div>
+    <h2 id="authTitle">Akkaunt yarating</h2><p id="authDesc">Reklama joylashtirish uchun ro‘yxatdan o‘ting.</p>
+    <div class="tabs"><button id="registerTab" class="active" onclick="setAuthMode('register')">Ro‘yxatdan o‘tish</button><button id="loginTab" onclick="setAuthMode('login')">Kirish</button></div>
+    <form id="authForm" onsubmit="submitAuth(event)">
+      <div class="field" id="nameField"><label>Ismingiz</label><input id="fullName" autocomplete="name" placeholder="Ism Familiya" required></div>
+      <div class="field"><label>Email</label><input id="email" type="email" autocomplete="email" placeholder="name@example.com" required></div>
+      <div class="field"><label>Parol</label><input id="password" type="password" autocomplete="current-password" minlength="8" placeholder="Kamida 8 ta belgi" required></div>
+      <button class="btn btn-primary wide" id="authSubmit">Akkaunt yaratish →</button>
+    </form>
+    <p class="notice">Akkauntingiz xavfsiz serverda saqlanadi.</p>
+  </div>
+</div>
+
+<div class="modal" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planModalTitle">
+ <div class="modalbox plan-modal-box">
+  <button class="close" onclick="closePlanModal()" aria-label="Yopish">×</button>
+  <div class="brand" style="font-size:18px;margin-bottom:14px"><span class="brandmark" style="width:32px;height:32px">R.</span> REKLIX</div>
+  <h2 id="planModalTitle">Tariflaringiz</h2><p>Hozir foydalanayotgan tarifingizda “Sizda shu tarif” deb ko‘rsatiladi. Boshqa tarifni olish uchun tugmani bosing.</p>
+  <div id="planChoices" class="pricing four-plans"></div>
+ </div>
+</div>
+
+<div class="modal" id="paymentModal" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
+ <div class="modalbox">
+  <button class="close" onclick="closePayment()" aria-label="Yopish">×</button>
+  <div class="brand" style="font-size:18px;margin-bottom:14px"><span class="brandmark" style="width:32px;height:32px">R.</span> REKLIX</div>
+  <h2 id="paymentTitle">Tarif uchun to‘lov</h2><p id="paymentPlanDesc">Tanlangan tarifni faollashtirish uchun to‘lov qiling.</p>
+  <div class="paybox"><strong>To‘lov rekvizitlari</strong><p id="receiverDisplay">Admin hali karta rekvizitlarini kiritmagan. Keyinroq urinib ko‘ring.</p><div class="copyrow"><code id="cardDisplay">KARTA KIRITILMAGAN</code><button class="btn btn-light" type="button" onclick="copyCard()">Nusxa olish</button></div></div>
+  <form onsubmit="submitPayment(event)">
+   <div class="field"><label>To‘lov qilgan ism-familiya</label><input id="payerName" required placeholder="Ism Familiya"></div>
+   <div class="field"><label>To‘lov summasi (so‘m)</label><input id="paidAmount" readonly></div>
+   <div class="field"><label>Chek / to‘lov skrinshoti</label><div class="uploadbox"><input id="paymentProof" type="file" accept="image/png,image/jpeg,image/webp" required><img class="preview" id="proofPreview" alt="Chek ko‘rinishi"></div></div>
+   <button class="btn btn-primary wide" type="submit">To‘lov chekini yuborish →</button>
+  </form>
+  <p class="notice">Chek admin tomonidan tekshiriladi. Tarif faqat tasdiqlangandan keyin faollashadi.</p>
+ </div>
+</div>
+
+<script src="/config.js"></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
